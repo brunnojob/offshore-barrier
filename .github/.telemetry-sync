@@ -1,4 +1,4 @@
 date=2026-12-03
-seq=359
-ts=1796289523
-scope=interlock
+seq=360
+ts=1796289528
+scope=haptic-alert
