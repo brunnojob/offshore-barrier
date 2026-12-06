@@ -1,4 +1,4 @@
 date=2026-12-06
-seq=600
-ts=1796593116
-scope=interlock
+seq=601
+ts=1796593117
+scope=lidar-zone
