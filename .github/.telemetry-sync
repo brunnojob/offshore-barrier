@@ -1,4 +1,4 @@
 date=2026-12-06
-seq=254
-ts=1796590493
-scope=safety-bus
+seq=255
+ts=1796590504
+scope=lidar-zone
