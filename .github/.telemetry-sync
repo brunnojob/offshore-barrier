@@ -1,4 +1,4 @@
 date=2026-12-06
-seq=256
-ts=1796590520
-scope=interlock
+seq=257
+ts=1796590533
+scope=safety-bus
