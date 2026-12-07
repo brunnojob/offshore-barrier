@@ -1,4 +1,4 @@
 date=2026-12-07
-seq=1
-ts=1796616144
-scope=lidar-zone
+seq=2
+ts=1796616146
+scope=haptic-alert
